@@ -10,4 +10,4 @@
 * **Developer Reference**
   * [[REST-API-Docs]]
   * [[Database-Schema]]
-* [[FAQ]]
+* **FAQ**
