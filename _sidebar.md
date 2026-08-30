@@ -1,6 +1,5 @@
 ### Documentation
 
-* [[Home]]
 * **Getting Started**
   * [[Installation]]
   * [[Quick-Start-Guide]]
